@@ -1,8 +1,8 @@
 <ul>
   <li>Top level page
     <ul>
-      <li>https://github.com/vladimirSirin/Hello-world/wiki/Sub-page-example</li>
-      <li>https://github.com/vladimirSirin/Hello-world/wiki/Sub-page-example</li>
+      <li>[first_page](https://github.com/vladimirSirin/Hello-world/wiki/Sub-page-example)</li>
+      <li>[second_page](https://github.com/vladimirSirin/Hello-world/wiki/Sub-page-example)</li>
     </ul>
   </li>
 </ul>
